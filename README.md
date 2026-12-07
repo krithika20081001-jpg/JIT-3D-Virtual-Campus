@@ -1,54 +1,58 @@
+# JIT 3D Virtual Campus
 
-# 🏫 JIT 3D Virtual Campus
+An interactive 3D-style virtual campus concept for **Jeppiaar Institute of Technology**, built using **HTML5, CSS3 and vanilla JavaScript** — no frameworks or 3D libraries.
 
-An interactive 3D virtual campus of Jeppiaar Institute of Technology, built using HTML, CSS, and JavaScript.
+## Preview
 
-## 🌐 About the Project
+Open the website locally by opening `index.html` in a modern browser. For the best experience, use a desktop browser.
 
-JIT 3D Virtual Campus is a web-based project designed to provide a virtual experience of the Jeppiaar Institute of Technology campus.
+## Features
 
-Users can explore campus buildings, facilities, and surroundings through an interactive 3D environment.
+- CSS 3D-style campus scene with academic block, library, computer labs, hostel and cafeteria concept buildings
+- Drag the campus to rotate the view
+- Scroll to zoom in and out
+- Select a building to view its information
+- Search the campus directory
+- Reset the camera view
+- Responsive layout for smaller screens
 
-## ✨ Features
-
-- Interactive 3D campus visualization
-- Realistic campus environment
-- Explore different campus buildings
-- Clickable campus facilities
-- User-friendly interface
-- Responsive web design
-
-## 🛠️ Technologies Used
+## Built With
 
 - HTML5
-- CSS3
-- JavaScript
+- CSS3 (3D transforms, perspective, gradients and responsive styling)
+- Vanilla JavaScript
 
-## 📂 Project Structure
+## Run Locally
+
+1. Clone or download this repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+
+You can also use the VS Code Live Server extension.
+
+## Project Structure
 
 ```text
 JIT-3D-Virtual-Campus/
-│
 ├── index.html
 ├── style.css
 ├── script.js
-├── images/
 └── README.md
 ```
 
-## 🚀 How to Run
+## Important Note
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open `index.html` in your web browser.
-4. Explore the virtual campus.
+This is an illustrative student concept model, not an architecturally accurate or official campus map. Building placement, dimensions and facility details are placeholders for the interactive demonstration. They should be verified and updated using approved campus references before presenting the model as an exact digital replica.
 
-## 🎯 Project Goal
+## Future Improvements
 
-To create an interactive digital representation of Jeppiaar Institute of Technology and provide users with an engaging virtual campus exploration experience.
+- Replace illustrative buildings with verified campus layouts and photographs
+- Add more campus facilities and detailed building information
+- Improve 3D geometry, textures, lighting and navigation
+- Add a hosted live demo
 
-## 👩‍💻 Developed By
+## Author
 
-Krithika A  
+**Krithika A**  
 Information Technology  
 Jeppiaar Institute of Technology
