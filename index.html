@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b2d">
+  <meta name="description" content="Explore the Jeppiaar Institute of Technology campus in an interactive 3D-style virtual experience.">
+  <title>JIT 3D Virtual Campus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="JIT Virtual Campus home">
+        <span class="brand-mark">JIT</span>
+        <span><strong>VIRTUAL CAMPUS</strong><small>JEPPIAAR INSTITUTE OF TECHNOLOGY</small></span>
+      </a>
+      <div class="top-actions">
+        <span class="live-dot">INTERACTIVE CAMPUS</span>
+        <button class="icon-button" id="resetView" type="button" title="Reset view" aria-label="Reset view">↺</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">YOUR CAMPUS, REIMAGINED</p>
+          <h1>Explore JIT in <span>3D.</span></h1>
+          <p class="intro-copy">Take a virtual walk around the campus. Select a building to discover more.</p>
+        </div>
+        <div class="campus-tag"><span class="tag-icon">⌖</span><span><b>JIT CAMPUS</b><small>Kunnam · Tamil Nadu, India</small></span></div>
+      </section>
+
+      <section class="explorer" aria-label="Interactive 3D campus explorer">
+        <div class="toolbar">
+          <label class="search-box"><span>⌕</span><input id="buildingSearch" type="search" placeholder="Find a campus facility..." autocomplete="off"></label>
+          <div class="toolbar-hint"><span class="mouse-icon">✥</span> Drag to rotate <i>·</i> Scroll to zoom</div>
+        </div>
+
+        <div class="viewport" id="viewport">
+          <div class="sky-glow"></div>
+          <div class="scene" id="scene">
+            <div class="campus-world" id="campusWorld">
+              <div class="ground">
+                <div class="ground-grid"></div>
+                <div class="main-road"></div>
+                <div class="side-road"></div>
+                <div class="walkway walkway-one"></div>
+                <div class="walkway walkway-two"></div>
+                <div class="lawn lawn-one"></div>
+                <div class="lawn lawn-two"></div>
+                <div class="court"><span>SPORTS COURT</span></div>
+              </div>
+
+              <button class="building academic" data-name="Academic Block" data-info="The academic block is the heart of campus life, with classrooms and learning spaces for students." style="--x:390px;--z:205px;--w:220px;--h:115px;--d:100px">
+                <span class="face front"><span class="building-sign">ACADEMIC BLOCK</span><span class="window-grid"></span><span class="entrance"></span></span><span class="face side"></span><span class="face roof"></span><span class="building-label">ACADEMIC BLOCK</span>
+              </button>
+
+              <button class="building library" data-name="Central Library" data-info="A dedicated learning space for reading, research and academic resources." style="--x:170px;--z:330px;--w:125px;--h:76px;--d:90px">
+                <span class="face front"><span class="building-sign">CENTRAL LIBRARY</span><span class="window-grid"></span><span class="entrance"></span></span><span class="face side"></span><span class="face roof"></span><span class="building-label">CENTRAL LIBRARY</span>
+              </button>
+
+              <button class="building lab" data-name="Computer Labs" data-info="Technology-focused lab spaces for practical sessions, coding and project work." style="--x:665px;--z:315px;--w:140px;--h:80px;--d:95px">
+                <span class="face front"><span class="building-sign">COMPUTER LABS</span><span class="window-grid"></span><span class="entrance"></span></span><span class="face side"></span><span class="face roof"></span><span class="building-label">COMPUTER LABS</span>
+              </button>
+
+              <button class="building hostel" data-name="Hostel" data-info="The student residence area. Add verified hostel details and photos as the campus model develops." style="--x:780px;--z:115px;--w:145px;--h:95px;--d:110px">
+                <span class="face front"><span class="building-sign">HOSTEL</span><span class="window-grid"></span><span class="entrance"></span></span><span class="face side"></span><span class="face roof"></span><span class="building-label">HOSTEL</span>
+              </button>
+
+              <button class="building mess" data-name="Mess & Cafeteria" data-info="The campus dining area. Explore this facility in the virtual campus." style="--x:190px;--z:115px;--w:130px;--h:65px;--d:85px">
+                <span class="face front"><span class="building-sign">MESS & CAFE</span><span class="window-grid"></span><span class="entrance"></span></span><span class="face side"></span><span class="face roof"></span><span class="building-label">MESS & CAFETERIA</span>
+              </button>
+
+              <div class="tree tree-a" style="--x:95px;--z:190px"></div><div class="tree tree-b" style="--x:330px;--z:100px"></div>
+              <div class="tree tree-c" style="--x:620px;--z:125px"></div><div class="tree tree-d" style="--x:880px;--z:310px"></div>
+              <div class="tree tree-e" style="--x:360px;--z:390px"></div><div class="tree tree-f" style="--x:560px;--z:390px"></div>
+              <div class="tree tree-g" style="--x:95px;--z:420px"></div><div class="tree tree-h" style="--x:900px;--z:75px"></div>
+              <div class="lamp lamp-a" style="--x:350px;--z:270px"></div><div class="lamp lamp-b" style="--x:625px;--z:260px"></div>
+            </div>
+          </div>
+          <div class="viewport-bottom"><span><i></i> 3D CAMPUS PREVIEW</span><span id="zoomValue">ZOOM 100%</span></div>
+          <div class="loading-note" id="loadingNote">Select any building to explore</div>
+        </div>
+
+        <div class="facility-strip">
+          <div><span class="strip-icon">⌂</span><span><b>5</b><small>Campus locations</small></span></div>
+          <div><span class="strip-icon">◈</span><span><b>3D</b><small>Interactive view</small></span></div>
+          <div><span class="strip-icon">◎</span><span><b>360°</b><small>Explore around</small></span></div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="info-panel" id="infoPanel" aria-live="polite">
+      <button class="close-panel" id="closePanel" type="button" aria-label="Close details">×</button>
+      <p class="eyebrow">CAMPUS DIRECTORY</p>
+      <h2 id="infoTitle">Welcome to JIT</h2>
+      <p id="infoText">Choose a building in the 3D campus to see its details here.</p>
+      <span class="panel-note">JIT · VIRTUAL CAMPUS</span>
+    </aside>
+    <footer><span>JIT 3D VIRTUAL CAMPUS</span><span>Student concept project · Built with HTML, CSS & JavaScript</span></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
