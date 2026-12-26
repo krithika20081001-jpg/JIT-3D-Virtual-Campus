@@ -56,3 +56,11 @@ This is an illustrative student concept model, not an architecturally accurate o
 **Krithika A**  
 Information Technology  
 Jeppiaar Institute of Technology
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+|  |
+| ------- |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/krithika20081001-jpg/JIT-3D-Virtual-Campus/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+<!---LeetCode Topics End-->
